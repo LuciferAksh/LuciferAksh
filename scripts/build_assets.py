@@ -49,15 +49,14 @@ def hero(theme):
 <ellipse cx="1000" cy="160" rx="330" ry="270" fill="url(#glow)"/>
 <circle class="pulse" cx="51" cy="54" r="6" fill="{p['accent']}"/>
 <text x="72" y="62" fill="{p['muted']}" font-size="24" letter-spacing="4">AKSHAT MISHRA</text>
-<text x="44" y="168" fill="{p['ink']}" font-size="76" font-weight="600" letter-spacing="-4">Building apps.</text>
-<text x="44" y="255" fill="{p['ink']}" font-size="76" font-weight="600" letter-spacing="-4">Improving open source.</text>
+<text x="44" y="168" fill="{p['ink']}" font-size="76" font-weight="600" letter-spacing="-4">Software developer</text>
+<text x="44" y="255" fill="{p['ink']}" font-size="76" font-weight="600" letter-spacing="-4">Open-source contributor</text>
 <text x="47" y="323" fill="{p['muted']}" font-size="28">Python · TypeScript · SQL</text>
-<text x="47" y="371" fill="{p['muted']}" font-size="24">Build with purpose. Follow the evidence. Keep improving.</text>
 {''.join(bars)}
-<path d="M46 410 H1154" stroke="{p['line']}" fill="none"/>
-<path class="packet" d="M46 410 H1154" stroke="{p['accent']}" stroke-width="2" fill="none"/>
+<path d="M46 365 H1154" stroke="{p['line']}" fill="none"/>
+<path class="packet" d="M46 365 H1154" stroke="{p['accent']}" stroke-width="2" fill="none"/>
 '''
-    svg(theme, "signal-hero", 440, content, "Akshat Mishra — Building apps. Improving open source. Python, TypeScript and SQL.")
+    svg(theme, "signal-hero", 395, content, "Akshat Mishra — Software developer and open-source contributor. Python, TypeScript and SQL.")
 
 def trail(theme):
     p = PALETTES[theme]
@@ -69,17 +68,17 @@ def trail(theme):
 def workbench(theme):
     p = PALETTES[theme]
     c = ""
-    for x, label, sub in [(24, "IncidentLab", "TRACE THE FAILURE"), (418, "RepoLens", "FOLLOW THE CHANGE"), (812, "SkillCheck", "CHECK THE RESULT")]:
+    for x, label, sub in [(24, "SyncForge", "OFFLINE COLLABORATION"), (418, "RepoLens", "CODE CHANGE ANALYSIS"), (812, "IncidentLab", "DISTRIBUTED TRACING")]:
         c += f'<rect x="{x}" y="16" width="364" height="255" rx="16" fill="{p["panel"]}"/><text x="{x+24}" y="63" font-size="31" font-weight="600" fill="{p["ink"]}">{label}</text><text x="{x+24}" y="98" font-size="17" letter-spacing="2" fill="{p["muted"]}">{sub}</text>'
-    for i, (y, w) in enumerate([(140, 280), (178, 210), (216, 125)]):
-        c += f'<rect class="trace" x="48" y="{y}" width="{w}" height="13" rx="4" fill="{p["accent"]}" opacity=".7" style="animation-delay:-{i*2}s"/>'
+    c += f'<path d="M130 155 C192 155 210 182 271 182 M130 210 C192 210 210 182 271 182" stroke="{p["accent"]}" stroke-width="2" fill="none"/>'
+    for i, (x, y) in enumerate([(130, 155), (130, 210), (271, 182)]):
+        c += f'<rect x="{x-46}" y="{y-17}" width="92" height="34" rx="8" fill="{p["bg"]}" stroke="{p["line"]}"/><rect class="trace" x="{x-30}" y="{y-3}" width="60" height="6" rx="3" fill="{p["accent"]}" style="animation-delay:-{i*2}s"/>'
     c += f'<path d="M478 182 H718" stroke="{p["line"]}" stroke-width="2" fill="none"/><path class="packet" d="M478 182 H718" stroke="{p["accent"]}" stroke-width="3" fill="none"/>'
     for i, x in enumerate([480, 590, 700]):
         c += f'<circle cx="{x}" cy="182" r="23" fill="{p["bg"]}" stroke="{p["line"]}" stroke-width="2"/><circle class="pulse" cx="{x}" cy="182" r="8" fill="{p["accent"]}" style="animation-delay:-{i*2}s"/>'
-    for i in range(3):
-        x = 850 + i * 100
-        c += f'<rect x="{x}" y="149" width="68" height="68" rx="15" fill="{p["bg"]}"/><path class="check" d="M{x+18} 182 l10 10 23 -25" stroke="{p["accent"]}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" style="animation-delay:-{i*2}s"/>'
-    svg(theme, "workbench", 288, c, "Three recent builds: IncidentLab traces services, RepoLens follows code dependencies, and SkillCheck evaluates coding checks. Illustrative graphics, not application screenshots.")
+    for i, (x, y, width) in enumerate([(836, 140, 280), (860, 178, 210), (884, 216, 125)]):
+        c += f'<rect class="trace" x="{x}" y="{y}" width="{width}" height="13" rx="4" fill="{p["accent"]}" opacity=".7" style="animation-delay:-{i*2}s"/>'
+    svg(theme, "workbench", 288, c, "Animated illustrations of SyncForge reconnecting editors, RepoLens following dependencies, and IncidentLab tracing requests.")
 
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)

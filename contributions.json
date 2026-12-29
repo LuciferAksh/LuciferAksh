@@ -1,59 +1,195 @@
 {
-  "checked_on": "2026-11-16",
+  "checked_on": "2026-12-29",
   "prs": [
     {
+      "name": "pytest-xdist",
+      "detail": "Keep surviving --dist each workers running after a last-test crash",
+      "url": "https://github.com/pytest-dev/pytest-xdist/pull/1465",
+      "number": 1465,
+      "state": "Merged",
+      "merged_at": "2026-12-23T17:20:41Z"
+    },
+    {
+      "name": "cv-benchkit",
+      "detail": "Reject malformed input shapes in bounding-box converters",
+      "url": "https://github.com/udayraj1238/cv-benchkit/pull/111",
+      "number": 111,
+      "state": "Merged",
+      "merged_at": "2026-12-24T23:32:29Z"
+    },
+    {
+      "name": "cv-benchkit",
+      "detail": "fix(metrics): reject box arrays with more than two dimensions",
+      "url": "https://github.com/udayraj1238/cv-benchkit/pull/85",
+      "number": 85,
+      "state": "Merged",
+      "merged_at": "2026-11-21T12:24:35Z"
+    },
+    {
+      "name": "Oribi",
+      "detail": "Preserve literal character references in Markdown reports",
+      "url": "https://github.com/oribi-oss/Oribi/pull/341",
+      "number": 341,
+      "state": "Merged",
+      "merged_at": "2026-12-22T04:34:33Z"
+    },
+    {
+      "name": "Oribi",
+      "detail": "Preserve NumPy calendar units in structured sample exports",
+      "url": "https://github.com/oribi-oss/Oribi/pull/340",
+      "number": 340,
+      "state": "Merged",
+      "merged_at": "2026-12-21T15:06:45Z"
+    },
+    {
+      "name": "Oribi",
+      "detail": "Preserve large NumPy timedeltas in structured exports",
+      "url": "https://github.com/oribi-oss/Oribi/pull/311",
+      "number": 311,
+      "state": "Merged",
+      "merged_at": "2026-12-04T04:15:24Z"
+    },
+    {
+      "name": "Oribi",
+      "detail": "Export pandas missing sample values as null",
+      "url": "https://github.com/oribi-oss/Oribi/pull/245",
+      "number": 245,
+      "state": "Merged",
+      "merged_at": "2026-11-28T07:17:31Z"
+    },
+    {
+      "name": "Oribi",
+      "detail": "Count temporal gap intervals exactly",
+      "url": "https://github.com/oribi-oss/Oribi/pull/139",
+      "number": 139,
+      "state": "Merged",
+      "merged_at": "2026-11-22T13:32:34Z"
+    },
+    {
       "name": "SQLFluff",
-      "detail": "DuckDB CREATE SECRET / DROP SECRET parsing and regression fixtures",
+      "detail": "DuckDB: parse CREATE SECRET and DROP SECRET",
       "url": "https://github.com/sqlfluff/sqlfluff/pull/9155",
       "number": 9155,
       "state": "Merged",
       "merged_at": "2026-11-15T01:02:03Z"
     },
     {
-      "name": "GmailCleaner",
-      "detail": "Ruff checks in CI and cleanup of existing findings",
-      "url": "https://github.com/akadeepesh/GmailCleaner/pull/24",
-      "number": 24,
+      "name": "Novela",
+      "detail": "Preserve Unicode titles in export and backup filenames",
+      "url": "https://github.com/akadeepesh/Novela/pull/20",
+      "number": 20,
       "state": "Merged",
-      "merged_at": "2026-11-16T14:15:54Z"
+      "merged_at": "2026-11-28T04:42:40Z"
     },
     {
       "name": "Rowsetta",
-      "detail": "Installed package version in the CLI, with regression coverage",
+      "detail": "feat(cli): report the installed version with --version",
       "url": "https://github.com/intesarjawad/rowsetta/pull/4",
       "number": 4,
       "state": "Merged",
       "merged_at": "2026-11-14T16:14:29Z"
     },
     {
+      "name": "Novela",
+      "detail": "Run lint, type checks, tests, and build in GitHub Actions",
+      "url": "https://github.com/akadeepesh/Novela/pull/21",
+      "number": 21,
+      "state": "Merged",
+      "merged_at": "2026-11-28T04:42:34Z"
+    },
+    {
+      "name": "GmailCleaner",
+      "detail": "Add Ruff lint checks to CI",
+      "url": "https://github.com/akadeepesh/GmailCleaner/pull/24",
+      "number": 24,
+      "state": "Merged",
+      "merged_at": "2026-11-16T14:15:54Z"
+    },
+    {
+      "name": "GmailCleaner",
+      "detail": "Configure Dependabot for Python, the site, and GitHub Actions",
+      "url": "https://github.com/akadeepesh/GmailCleaner/pull/25",
+      "number": 25,
+      "state": "Merged",
+      "merged_at": "2026-11-26T07:20:35Z"
+    },
+    {
       "name": "Sklearn-genetic-opt",
-      "detail": "Explain cross-validation MAE versus held-out test MAE",
+      "detail": "docs: distinguish CV and held-out test MAE in the recipe",
       "url": "https://github.com/rodrigo-arenas/Sklearn-genetic-opt/pull/401",
       "number": 401,
       "state": "Merged",
       "merged_at": "2026-11-14T18:15:11Z"
     },
     {
-      "name": "Claude Agent SDK",
-      "detail": "Handle malformed parent IDs in session-history reads",
-      "url": "https://github.com/anthropics/claude-agent-sdk-python/pull/1511",
-      "number": 1511,
+      "name": "Stormfork",
+      "detail": "fix(cli): explain invalid ISO timestamps",
+      "url": "https://github.com/intesarjawad/stormfork/pull/4",
+      "number": 4,
       "state": "Open",
       "merged_at": null
     },
     {
       "name": "Novela",
-      "detail": "Preserve Unicode titles in exported and backup filenames",
-      "url": "https://github.com/akadeepesh/Novela/pull/20",
-      "number": 20,
+      "detail": "Cover multilingual word counting with unit tests",
+      "url": "https://github.com/akadeepesh/Novela/pull/24",
+      "number": 24,
+      "state": "Open",
+      "merged_at": null
+    },
+    {
+      "name": "Novela",
+      "detail": "Cover chapter numbering styles with unit tests",
+      "url": "https://github.com/akadeepesh/Novela/pull/25",
+      "number": 25,
+      "state": "Open",
+      "merged_at": null
+    },
+    {
+      "name": "Rowsetta",
+      "detail": "Reject directories before loading the model for rowsetta open",
+      "url": "https://github.com/intesarjawad/rowsetta/pull/19",
+      "number": 19,
+      "state": "Open",
+      "merged_at": null
+    },
+    {
+      "name": "Novela",
+      "detail": "Preserve blank lines in long chapter version diffs",
+      "url": "https://github.com/akadeepesh/Novela/pull/27",
+      "number": 27,
+      "state": "Open",
+      "merged_at": null
+    },
+    {
+      "name": "Novela",
+      "detail": "Share pagination between the book and chapter readers",
+      "url": "https://github.com/akadeepesh/Novela/pull/26",
+      "number": 26,
       "state": "Open",
       "merged_at": null
     },
     {
       "name": "Stormfork",
-      "detail": "Actionable CLI errors for invalid timestamps",
-      "url": "https://github.com/intesarjawad/stormfork/pull/4",
-      "number": 4,
+      "detail": "Document a reproducible perturb relocation dry run",
+      "url": "https://github.com/intesarjawad/stormfork/pull/14",
+      "number": 14,
+      "state": "Open",
+      "merged_at": null
+    },
+    {
+      "name": "Stormfork",
+      "detail": "Test --debug for missing inputs in three Stormfork commands",
+      "url": "https://github.com/intesarjawad/stormfork/pull/13",
+      "number": 13,
+      "state": "Open",
+      "merged_at": null
+    },
+    {
+      "name": "Claude Agent SDK for Python",
+      "detail": "fix(sessions): tolerate non-string parent UUIDs in history reads",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/pull/1511",
+      "number": 1511,
       "state": "Open",
       "merged_at": null
     }
